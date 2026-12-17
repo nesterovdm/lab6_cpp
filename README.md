@@ -85,8 +85,6 @@
 
 ![](screenshots/3_1.png)
 
-![](screenshots/3_2.png)
-
 # Задание 4
 
 ### Текст задачи
